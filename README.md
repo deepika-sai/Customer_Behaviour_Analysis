@@ -54,6 +54,7 @@ Presented the project workflow, analysis, dashboard, and major findings.
 Dashboard:
 
 The Power BI dashboard provides a visual overview of customer shopping behaviour, helping users understand important patterns and trends through interactive charts, graphs, and KPIs.
+
 Dashboard File: customer_behaviour_dashboard.pbix
 
 Results & Insights:
