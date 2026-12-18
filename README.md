@@ -9,6 +9,7 @@ The main objective is to transform raw customer data into meaningful insights th
 Dataset:
 
 The project uses a customer shopping behaviour dataset containing information related to:
+
 Customer demographics
 Product categories
 Purchase details
@@ -16,6 +17,7 @@ Shopping preferences
 Payment methods
 Discounts and subscriptions
 Customer reviews and ratings
+
 Tools & Technologies:
 
 Python: Data loading, data cleaning, and Exploratory Data Analysis (EDA).
