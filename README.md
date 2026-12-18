@@ -17,14 +17,23 @@ Payment methods
 Discounts and subscriptions
 Customer reviews and ratings
 Tools & Technologies:
+
 Python: Data loading, data cleaning, and Exploratory Data Analysis (EDA).
+
 Pandas & NumPy: Data manipulation and preprocessing.
+
 Matplotlib & Seaborn: Data visualization and pattern analysis.
+
 SQL: Data querying and business analysis.
+
 PostgreSQL / MySQL / SQL Server: Database management and query execution.
+
 Power BI: Interactive dashboard creation and data visualization.
+
 Gamma AI: Professional presentation creation.
+
 Project Workflow
+
 1. Data Loading:
 Imported the dataset into Python using Pandas.
 Examined the dataset structure, columns, and data types.
